@@ -1,6 +1,44 @@
 const insightsPosts = [
 
 {
+  date: "Post date: 10-28-2026",
+  category: " Vaccine update ",
+  tags: ["Vaccines", "Pneumococcal Vaccines", "mRNA", "Vaccine Manufacturing"],
+  title: " Sept/Oct 2026 Vaccines Update ",
+  summary: `
+    <p>
+      Vaccine developments from September 11 to October 28 highlight progress in antigen breadth alongside continuing manufacturing and regulatory challenges. Vaxcyte reported positive Phase 3 results for its 31-valent pneumococcal candidate, although two serotypes missed a stricter individual comparison against PCV21. Pfizer also presented infant data for its 25-valent candidate.
+    </p>
+    <p>
+      In respiratory vaccines, GSK confirmed Phase 3 development of an mRNA influenza candidate targeting both haemagglutinin and neuraminidase. A separate Phase 1 publication from Arcturus found that a longer interval between doses improved the durability of antibody responses to its self-amplifying RNA H5N1 candidate. Together, these programs illustrate different approaches to improving RNA vaccines through antigen design and dosing, without yet establishing superior clinical protection.
+    </p>
+    <p>
+      Sanofi inaugurated a CAD925 million influenza vaccine facility in Toronto, with production planned for early 2027 pending regulatory approval. The facility will manufacture Fluzone High-Dose and provide capacity for future pandemic influenza responses, strengthening Canada's domestic vaccine manufacturing capabilities.
+    </p>
+    <p>
+      Bharat Biotech announced a Gavi-backed UNICEF agreement to reduce the price of RTS,S/AS01 malaria vaccine by approximately 40%, to EUR5.50 per dose, from early 2027. Supported by advance financing, the agreement could help immunization programs reach more children within constrained budgets.
+    </p>
+    <p>
+      The UK MHRA withdrew the authorization for Valneva's live attenuated chikungunya vaccine, IXCHIQ, after reviewing its benefit-risk balance for UK travelers. Valneva stated that the decision was not linked to a newly identified safety signal and did not affect its licenses in other markets. The outcome reinforces the importance of evaluating vaccine benefit and risk in the intended population and exposure setting.
+    </p>
+    <p>
+      References:
+      <a href="https://investors.vaxcyte.com/news-releases/news-release-details/vaxcyte-reports-positive-topline-data-opus-1-pivotal-adult-phase">Vaxcyte Phase 3 results</a>;
+      <a href="https://www.pfizer.com/news/press-release/press-release-detail/pfizers-25-valent-pediatric-pneumococcal-conjugate-vaccine">Pfizer PCV25 data</a>;
+      <a href="https://www.gsk.com/media/nw0az1nj/q3-2026-results-announcement.pdf">GSK Q3 update</a>;
+      <a href="https://doi.org/10.1038/s41467-026-78031-9">Arcturus H5N1 study</a>;
+      <a href="https://www.newswire.ca/news-releases/sanofi-inaugurates-new-flu-vaccine-facility-canada-s-largest-biomanufacturing-investment-887807420.html">Sanofi manufacturing facility</a>;
+      <a href="https://www.bharatbiotech.com/images/press/Bharat%20Biotech%20Announces%20Equitable%20Pricing%20for%20Malaria%20Vaccine.pdf">Bharat Biotech malaria vaccine agreement</a>;
+      <a href="https://www.gov.uk/drug-safety-update/ixchiq-chikungunya-vaccine-uk-marketing-authorisation-withdrawn-following-safety-review">MHRA IXCHIQ decision</a>;
+      <a href="https://valneva.com/press-release/valneva-provides-update-on-ixchiq-in-the-united-kingdom/">Valneva statement</a>
+    </p>
+  `,
+  link: "insights.html#post-vaccine-update-october-2026"
+},
+
+
+  
+{
 date:
 "Post date: 09-30-2026",
 
