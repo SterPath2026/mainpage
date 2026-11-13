@@ -1,6 +1,52 @@
 const insightsPosts = [
 
 {
+  date: "Post date: 11-13-2026",
+  category: "Therapeutics update",
+  tags: ["Therapeutics", "RNA", "Oncology", "Obesity", "Gene Therapy", "Drug Manufacturing"],
+  title: "October–November therapeutics update ",
+  summary: `
+    <p>
+      Therapeutics developments from October 1 to November 13, 2026 included substantial investment in new treatment formats. Pfizer secured a funding agreement under which Blackstone Life Sciences will cover up to $1.5 billion of development costs through 2028 for berobenatide, an investigational monthly injectable GLP-1 receptor agonist for obesity. Pfizer retains ownership and operational control. The agreement supports a program seeking to reduce dosing frequency.
+    </p>
+    <p>
+      Novartis agreed to license Abogen's ABO2203, an mRNA-encoded T-cell engager being developed for autoimmune diseases. The approach uses mRNA to instruct the body to produce a protein that brings T cells into contact with B cells, with the aim of depleting disease-driving B cells. The agreement includes $575 million upfront and options on additional RNA programs. It extends pharmaceutical investment in mRNA beyond vaccines, without yet establishing clinical benefit for this approach.
+    </p>
+    <p>
+      Roche expanded its collaboration with Hansoh around antibody-drug conjugates, which link an antibody to a drug payload to direct treatment toward cancer cells. The agreement includes two preclinical programs and additional Roche-selected targets, with $400 million upfront and a further $110 million at the first anniversary. More than $15 billion in possible milestone payments depends on progress across the portfolio; it is not an upfront investment.
+    </p>
+    <p>
+      BioNTech reported that adding its mRNA cancer immunotherapy BNT113 to pembrolizumab did not significantly improve progression-free survival in the AHEAD-MERIT trial in HPV16-positive advanced head-and-neck cancer. The study continues to assess overall survival, which could still support a positive trial outcome under its prespecified design. The finding is a setback for this treatment combination, rather than a conclusion about all mRNA cancer therapies.
+    </p>
+    <p>
+      RNA therapeutics reached a new regulatory milestone. FDA approved GSK's Hibsago, or bepirovirsen, the first antisense oligonucleotide treatment for chronic hepatitis B. Used with existing antivirals in selected adults without cirrhosis, it allowed a minority of trial participants to maintain viral control after stopping all hepatitis B treatment. The approval creates a finite-treatment option for some patients, but eligibility restrictions and boxed warnings for serious liver reactions and low platelet counts remain important.
+    </p>
+    <p>
+      Long-term safety came into sharper focus for viral gene delivery. FDA began investigating malignancy associated with Zolgensma, Novartis's AAV-based gene therapy for spinal muscular atrophy, after molecular analysis linked vector integration to two tumors. FDA continues to consider the benefits of Zolgensma and the related product Itvisma to outweigh their risks for approved uses. The investigation nevertheless reinforces the importance of vector design and long-term follow-up.
+    </p>
+    <p>
+      FDA also finalized guidance on potency assurance for cell and gene therapies. It recommends linking material controls, manufacturing processes and biological-activity testing throughout development and commercial supply. For developers, the practical implication is to establish how product quality supports the intended therapeutic activity early, then strengthen that evidence as the process develops.
+    </p>
+    <p>
+      In manufacturing, Lonza agreed to acquire five US CDMO sites from Merck KGaA, with closing expected in mid-2027. The network includes antibody-drug conjugate capabilities, viral-vector production and lipid nanoparticle and liposome services. The transaction would bring more development and manufacturing activities under one provider. Its effect on delivery timelines and costs will depend on integration and execution; the acquisition itself does not create new installed capacity.
+    </p>
+    <p>
+      References:
+      <a href="https://www.pfizer.com/news/press-release/press-release-detail/pfizer-and-blackstone-life-sciences-announce-strategic">Pfizer: obesity development funding</a>;
+      <a href="https://www.prnewswire.com/news-releases/abogen-announces-licensing-and-option-agreement-with-novartis-to-advance-mrna-encoded-t-cell-engager-and-other-potential-rna-programs-302896971.html">Abogen: Novartis agreement</a>;
+      <a href="https://www.hspharm.com/news/news-detail-513518.htm">Hansoh: Roche ADC collaboration</a>;
+      <a href="https://www.biontech.com/us/en/home/mediaroom/news/press-releases/2026/10/BioNTech-Provides-Update-on-Phase-2-3-Clinical-Trial-for-mRNA-Cancer-Immunotherapy-Candidate-BNT113-in-Metastatic-HPV16-positive-Head-and-Neck-Cancer.html">BioNTech: BNT113 trial update</a>;
+      <a href="https://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment">FDA: bepirovirsen approval</a>;
+      <a href="https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-investigating-serious-risk-malignancy-linked-zolgensma-gene-therapy">FDA: Zolgensma safety investigation</a>;
+      <a href="https://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality">FDA: potency assurance</a>;
+      <a href="https://www.lonza.com/news/2026-11-03-07-00">Lonza: US manufacturing network acquisition</a>
+    </p>
+  `,
+  link: "insights.html#post-therapeutics-update-october-november-2026"
+},
+
+  
+  {
   date: "Post date: 10-28-2026",
   category: " Vaccine update ",
   tags: ["Vaccines", "Pneumococcal Vaccines", "mRNA", "Vaccine Manufacturing"],
