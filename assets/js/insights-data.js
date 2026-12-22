@@ -2,6 +2,68 @@ const insightsPosts = [
 
 {
   date: "Post date: 12-22-2026",
+  category: " Therapeutics update ",
+  tags: ["Therapeutics", "Obesity", "RNA Therapeutics", "Gene Editing", "Oncology", "Biopharmaceutical Manufacturing"],
+  title: "Nov/Dec 2026 Therapeutics Update ",
+  summary: `
+    <p>
+      Developments over the past several weeks highlight the growing diversity of obesity treatments, continued clinical progress in genetic medicines, and increasing competition between therapeutic modalities in oncology. Manufacturing scalability and the cost of treatment are also becoming more prominent considerations as these markets mature.
+    </p>
+
+    <p>
+      In obesity and metabolic disease, the FDA approved Novo Nordisk’s Glemway (CagriSema), a once-weekly injectable combination of semaglutide and cagrilintide. The treatment combines GLP-1 receptor activation with the effects of an amylin analogue, targeting complementary mechanisms involved in appetite regulation. In the Phase 3 REDEFINE 1 study, participants receiving CagriSema achieved an estimated mean weight loss of 22.7% at 68 weeks, assuming adherence to treatment. Eli Lilly also received FDA approval for Foundayo (orforglipron), its once-daily oral small-molecule GLP-1 receptor agonist, for adults with type 2 diabetes. Already approved for weight management, orforglipron can be taken without restrictions around food or drink. Together, these approvals illustrate two important directions in metabolic drug development: improving efficacy through combination treatments and simplifying administration through oral small molecules.
+    </p>
+
+    <p>
+      Investment in obesity is also expanding beyond the mainstream GLP-1 market. AstraZeneca announced an agreement to acquire Rhythm Pharmaceuticals for approximately $10.1 billion upfront, with up to an additional $1.1 billion in contingent payments. Rhythm’s lead product, Imcivree (setmelanotide), targets the melanocortin-4 receptor pathway, which regulates hunger and energy balance, and is approved for certain rare forms of obesity. The acquisition would give AstraZeneca an established commercial presence in this segment, together with a pipeline of next-generation oral and injectable treatments.
+    </p>
+
+    <p>
+      At the same time, pricing pressure is increasing for established metabolic medicines. The US Centers for Medicare & Medicaid Services announced a negotiated Medicare price of $150 per 30-day supply of Lilly’s Trulicity, effective in 2028, compared with a 2025 Medicare gross cost of $965. Although this comparison does not account for existing rebates, it highlights the importance of manufacturing efficiency and clinical differentiation as competition within the GLP-1 class intensifies.
+    </p>
+
+    <p>
+      In genetic medicines, long-term results published in Nature Medicine provided further evidence supporting the durability of Casgevy, the CRISPR-based treatment developed by Vertex Pharmaceuticals and CRISPR Therapeutics for sickle cell disease. The treatment involves collecting a patient’s blood-forming stem cells, editing them outside the body to increase fetal hemoglobin production, and returning them to the patient following conditioning. All 46 participants in the Phase 3 study achieved at least 12 consecutive months without severe vaso-occlusive crises, with a mean crisis-free duration of 3.9 years. Eight participants subsequently experienced another crisis. These findings strengthen confidence in the durability of gene editing while leaving important challenges around conditioning, individualized manufacturing and treatment accessibility.
+    </p>
+
+    <p>
+      RNA-based therapeutics also continued to expand into neurological indications. The FDA approved Regeneron’s Livsayis (cemdisiran), a small interfering RNA therapy for a common form of generalized myasthenia gravis, an autoimmune disease that causes muscle weakness. Administered by subcutaneous injection every three months, cemdisiran reduces production of complement protein C5, which contributes to damage at the neuromuscular junction. The approval provides another example of how sustained suppression of a disease-associated protein through RNA interference can offer an alternative to more frequently administered biologic therapies.
+    </p>
+
+    <p>
+      In neurodegenerative diseases, Ionis and Otsuka reported positive Phase 3 results for ulefnersen, an antisense oligonucleotide developed for a rare form of amyotrophic lateral sclerosis (ALS) caused by mutations in the FUS gene. The treatment demonstrated a statistically significant benefit on a combined measure of patient function and survival. Separately, Biogen reported that twice-yearly treatment with diranersen, an antisense oligonucleotide designed to reduce production of tau protein, was associated with 38% slower clinical decline at two years in a Phase 2 study of early Alzheimer’s disease. The Alzheimer’s findings remain preliminary, as the two-year analysis came from an open-label extension and the original trial did not meet its primary dose-response endpoint. Both programs illustrate the growing interest in using RNA-targeted medicines to address underlying drivers of neurodegenerative disease.
+    </p>
+
+    <p>
+      In oncology, the FDA approved earlier use of Johnson & Johnson’s Talvey (talquetamab) in combination with daratumumab, with or without pomalidomide, for patients with relapsed or refractory multiple myeloma following at least one qualifying prior treatment regimen. Talvey is a bispecific antibody that redirects a patient’s T cells toward cancer cells expressing GPRC5D. The expansion of readily available T-cell engaging antibodies into earlier treatment settings increases competition with personalized CAR-T therapies. The relative benefits of these approaches will increasingly depend on the durability of response, safety, treatment frequency and the ability to deliver therapy when patients need it.
+    </p>
+
+    <p>
+      On the manufacturing side, WuXi Biologics announced plans to acquire an integrated biologics manufacturing site in Hangzhou, China, designed to add approximately 90,000 liters of drug substance capacity and three sterile drug product manufacturing lines. The site will support multiple presentations, including cartridges, prefilled syringes and vials for liquid and lyophilized products. Initial operations are expected to begin in 2027. The investment highlights the importance of combining upstream manufacturing capacity with flexible drug product capabilities as biologic therapies expand into larger patient populations and increasingly diverse administration formats.
+    </p>
+
+    <p>
+      References:
+      <a href="https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=922643">Novo Nordisk – CagriSema approval</a>;
+      <a href="https://investor.lilly.com/node/55426">Eli Lilly – Orforglipron approval</a>;
+      <a href="https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html">AstraZeneca – Rhythm acquisition</a>;
+      <a href="https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2028.pdf">CMS – Medicare negotiated prices</a>;
+      <a href="https://www.nature.com/articles/s41591-026-04802-y">Nature Medicine – Casgevy long-term results</a>;
+      <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221251Orig1s000lbl.pdf">FDA – Cemdisiran prescribing information</a>;
+      <a href="https://ir.ionis.com/node/35281">Ionis – Ulefnersen Phase 3 results</a>;
+      <a href="https://investors.biogen.com/node/31166">Biogen – Diranersen two-year results</a>;
+      <a href="https://investors.biogen.com/news-releases/news-release-details/topline-results-phase-2-celia-study-diranersen-biib080-first">Biogen – CELIA primary analysis</a>;
+      <a href="https://www.fda.gov/drugs/cancer-approvals/fda-approves-two-additional-multiple-myeloma-indications-talquetamab-tgvs">FDA – Talquetamab expanded approval</a>;
+      <a href="https://www.wuxibiologics.com/press-release/wuxi-biologics-expands-global-manufacturing-network-with-hangzhou-site-acquisition-to-meet-strong-market-demand-increasing-ds-capacity-by-20-and-dp-facilities-to-21/">WuXi Biologics – Manufacturing expansion</a>
+    </p>
+  `,
+  link: "insights.html#post-therapeutics-update-december-2026"
+},
+
+
+  
+{
+  date: "Post date: 12-22-2026",
   category: " Vaccine update ",
   tags: ["Vaccines", "mRNA", "Adjuvants", "Vaccine Formulation"],
   title: "Nov/Dec 2026 Vaccine Updates ",
