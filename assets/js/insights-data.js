@@ -54,7 +54,7 @@ const insightsPosts = [
       <a href="https://investors.biogen.com/node/31166">Biogen – Diranersen two-year results</a>;
       <a href="https://investors.biogen.com/news-releases/news-release-details/topline-results-phase-2-celia-study-diranersen-biib080-first">Biogen – CELIA primary analysis</a>;
       <a href="https://www.fda.gov/drugs/cancer-approvals/fda-approves-two-additional-multiple-myeloma-indications-talquetamab-tgvs">FDA – Talquetamab expanded approval</a>;
-      <a href="https://www.wuxibiologics.com/press-release/wuxi-biologics-expands-global-manufacturing-network-with-hangzhou-site-acquisition-to-meet-strong-market-demand-increasing-ds-capacity-by-20-and-dp-facilities-to-21/">WuXi Biologics – Manufacturing expansion</a>
+      <a href="https://www.prnewswire.com/news-releases/wuxi-biologics-expands-global-manufacturing-network-with-hangzhou-site-acquisition-to-meet-strong-market-demand-increasing-ds-capacity-by-20-and-dp-facilities-to-21-302954783.html">WuXi Biologics – Manufacturing expansion</a>
     </p>
   `,
   link: "insights.html#post-therapeutics-update-december-2026"
