@@ -1,6 +1,48 @@
 const insightsPosts = [
 
 {
+  date: "Post date: 12-22-2026",
+  category: " Vaccine update ",
+  tags: ["Vaccines", "mRNA", "Adjuvants", "Vaccine Formulation"],
+  title: "Nov/Dec 2026 Vaccine Updates ",
+  summary: `
+    <p>
+      Recent developments across the vaccine industry highlight the growing commercial value of established adjuvant technologies, progress in mRNA influenza vaccines, and continued efforts to improve the stability and manufacturability of RNA-based products.
+    </p>
+
+    <p>
+      Pfizer exercised its second licensing option for Novavax’s Matrix-M adjuvant, expanding the potential use of the technology across its vaccine portfolio. Sanofi also advanced its influenza–COVID-19 combination vaccine into Phase 3 development in Europe, triggering a $125 million milestone payment to Novavax. Together, these developments illustrate how clinically validated adjuvant systems can generate value across multiple products and partnerships.
+    </p>
+
+    <p>
+      Moderna received a positive recommendation from the European Medicines Agency’s CHMP for mFlusiva, its seasonal mRNA influenza vaccine for adults aged 50 years and older. The vaccine demonstrated superior protection compared with a standard-dose, egg-based influenza vaccine. Meanwhile, Moderna’s Phase 3 norovirus vaccine did not meet the statistical criteria for early success at interim analysis. These contrasting outcomes highlight the importance of evaluating the clinical advantages of mRNA technology in the context of each disease and its specific requirements for protective immunity.
+    </p>
+
+    <p>
+      In pneumococcal vaccine development, Vaxcyte reported encouraging Phase 2 infant results for its 31-valent conjugate vaccine, VAX-31. The optimized formulation met the company’s descriptive immunogenicity benchmark for 27 of 31 vaccine serotypes. Four serotypes shared with the comparator remained below the benchmark, illustrating the challenge of expanding antigen coverage while maintaining individual component performance in increasingly complex vaccine formulations.
+    </p>
+
+    <p>
+      Progress in RNA vaccine formulation and manufacturing is also worth following. A study published in Advanced Science demonstrated that a spray-dried mRNA-LNP formulation retained biological activity for more than three years under refrigerated conditions. Separately, CEPI and Wellcome Leap announced funding for a project combining synthetic DNA templates, self-amplifying RNA and continuous-flow manufacturing. While both approaches require further development, they address two important constraints on the broader deployment of RNA vaccines: storage requirements and manufacturing timelines.
+    </p>
+
+    <p>
+      References:
+      <a href="https://ir.novavax.com/press-releases/2026-12-15-Novavax-Announces-that-Pfizer-has-Exercised-its-Second-Field-Option-Under-Matrix-M-R-Adjuvant-License-Agreement">Novavax / Pfizer</a>;
+      <a href="https://ir.novavax.com/press-releases/2026-11-05-Novavax-Reports-Third-Quarter-2026-Financial-Results-and-Operational-Highlights">Novavax / Sanofi</a>;
+      <a href="https://www.ema.europa.eu/en/documents/smop-initial/chmp-summary-positive-opinion-mflusiva_en.pdf">EMA</a>;
+      <a href="https://www.sec.gov/Archives/edgar/data/1682852/000168285226000194/exhibit9912026q3pressrelea.htm">Moderna</a>;
+      <a href="https://investors.vaxcyte.com/news-releases/news-release-details/vaxcyte-announces-positive-topline-safety-tolerability-and-post/">Vaxcyte</a>;
+      <a href="https://doi.org/10.1002/advs.78751">Sarode et al., Advanced Science</a>;
+      <a href="https://cepi.net/cepi-and-wellcome-leap-project-accelerate-next-generation-rna-vaccine-production">CEPI</a>
+    </p>
+  `,
+  link: "insights.html#post-vaccine-update-december-2026"
+},
+
+
+  
+{
   date: "Post date: 11-13-2026",
   category: "Therapeutics update",
   tags: ["Therapeutics", "RNA", "Oncology", "Obesity", "Gene Therapy", "Drug Manufacturing"],
